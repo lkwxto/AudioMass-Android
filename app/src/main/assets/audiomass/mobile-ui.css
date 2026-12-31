@@ -1,0 +1,55 @@
+* {
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+}
+
+input, textarea {
+    -webkit-user-select: auto;
+    user-select: auto;
+}
+
+wave, canvas, .pk_wave, .pk_pe {
+    touch-action: none !important;
+}
+
+.pk_hdr {
+    min-height: 44px !important;
+}
+
+.pk_hdr .pk_btn,
+.pk_menu .pk_opt,
+.pk_tlb .pk_btn {
+    min-height: 40px !important;
+    min-width: 40px !important;
+    padding: 8px 12px !important;
+    font-size: 14px !important;
+    line-height: 24px !important;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+}
+
+.pk_modal {
+    max-width: 92vw !important;
+    max-height: 86vh !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+}
+
+.pk_modal .pk_btn {
+    min-height: 40px !important;
+    padding: 8px 16px !important;
+    font-size: 14px !important;
+}
+
+input[type="range"] {
+    height: 32px !important;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50%;
+}
